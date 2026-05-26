@@ -1,0 +1,3 @@
+name = "Go Fish Template"
+grammar = "gotmpl"
+path_suffixes = ["fish.gotmpl", "fish.tmpl", "fish.tpl"]
