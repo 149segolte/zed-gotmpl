@@ -6,6 +6,7 @@ path_suffixes = [
     "txt.gotpl",
     "go.txt",
     "gtpl",
+    "tmpl",
 ]
 tab_size = 4
 hard_tabs = true
